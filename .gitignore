@@ -1,0 +1,31 @@
+# Local dependencies and generated files
+/bin/
+/models/
+/.work/
+/.check/
+/字幕/
+*.exe
+*.dll
+*.pdb
+*.log
+*.partial
+
+# Recordings and captions
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.wmv
+*.ts
+*.m4v
+*.mp3
+*.m4a
+*.wav
+*.aac
+*.flac
+*.ogg
+*.opus
+*.wma
+*.srt
+*.vtt
